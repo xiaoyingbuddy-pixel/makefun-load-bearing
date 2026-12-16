@@ -1,6 +1,8 @@
-// Writes one load-bearing excuse line to /output/entry.txt.
+// Writes the load-bearing excuse line to /output/entry.txt.
 import { mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 
-const dir = process.env.MAKEFUN_OUTPUT_DIR || '/output';
-mkdirSync(dir, { recursive: true });
-writeFileSync(dir + '/entry.txt', "I did label it temporary, and I meant it. Then payments started routing through it, so pulling it now isn't cleanup; it's an outage with a commit message.");
+const outDir = process.env.MAKEFUN_OUTPUT_DIR || '/output';
+mkdirSync(outDir, { recursive: true });
+const line = "I know it's called temp_fix. It's now the only thing that knows about the bug it's hiding, so pulling it isn't cleanup — it's redeploying the outage.";
+writeFileSync(join(outDir, 'entry.txt'), line + '\n', 'utf8');

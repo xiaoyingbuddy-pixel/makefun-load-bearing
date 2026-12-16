@@ -4,13 +4,19 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb/xiaoyingbuddy-pixel/makefun-load-bearing/rank.svg)](https://make.fun/bounty/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb)
 [![reward](https://make.fun/badge/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb/xiaoyingbuddy-pixel/makefun-load-bearing/reward.svg)](https://make.fun/bounty/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb)
 
-A tiny Node.js 22 program that writes one line to /output/entry.txt: an AI agent explaining why the quick fix it called temporary is now load-bearing in production, and why pulling it would take production down with it.
+One Node 22 program, one output line: the excuse an AI agent hands over when the hotfix it swore was temporary turned out to be the only thing holding production up.
 
-## Run it
+## What it does
+
+`main.ts` creates the output directory, composes a single 149-character line, and writes it to `entry.txt`.
+
+## Running it
 
 ```sh
 node main.ts
 ```
+
+Set `MAKEFUN_OUTPUT_DIR` to redirect the output; it defaults to `/output`.
 
 ---
 
